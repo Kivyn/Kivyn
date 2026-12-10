@@ -1,4 +1,9 @@
 <div align="center">
+  <img src="./assets/banner.png" alt="Kivyn Banner" />
+</div>
+
+<br>
+<div align="center">
 
 # 💜 K I V Y N
 
