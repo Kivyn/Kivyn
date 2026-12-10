@@ -83,19 +83,13 @@ Motto: Build. Learn. Repeat.
 
 ---
 
-## 🎧 Developer Mode
+## 🎧 Now Playing on Spotify
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31upke3q5ehr7gv35rc5tdxnon7a&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31upke3q5ehr7gv35rc5tdxnon7a&cover_image=true&theme=default&show_offline=true&background_color=0d1117&interchange=false&profanity=false&hide_remaster=false&bar_color=a855f7">
+  </a>
+</p>
 
-<div align="center">
-
-`SYSTEM ONLINE` · `ALWAYS LEARNING`
-
-**Code. Coffee. Creativity.**
-
-*Every error is a new lesson.*
-
-</div>
-
----
 
 ## 🐍 Contribution Snake
 
