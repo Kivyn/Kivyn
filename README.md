@@ -1,16 +1,52 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Kivyn/Kivyn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 💜 K I V Y N
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe;Software+Development;DevOps+%26+Cybersecurity;Build.+Learn.+Repeat." />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+## 👾 About Me
+
+​```yaml
+Name: Kieu Vinh Tien
+Nickname: Kivyn
+Education: CMC University
+Location: Hanoi, Vietnam
+Interests:
+  - Software Development
+  - DevOps
+  - Cybersecurity
+  - Artificial Intelligence
+​```
+
+---
+
+## ⚡ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,cs,js,react,nodejs,spring,html,css,mysql,linux,kali,docker,jenkins,git,github&perline=9" />
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- 💻 Building software applications
+- ⚙️ CI/CD & DevOps automation
+- 🛡️ Exploring Cybersecurity
+- 🤖 Learning Artificial Intelligence
+
+---
+
+<div align="center">
+
+### 💜 Code. Coffee. Creativity.
+
+*Always learning, always evolving.*
+
+</div>
