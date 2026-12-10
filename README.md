@@ -3,27 +3,51 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe;Software+Development;DevOps+%26+Cybersecurity;Build.+Learn.+Repeat."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+universe;Software+Development;DevOps+%26+Cybersecurity;Build.+Learn.+Repeat."/>
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Developer-9333EA?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/DevOps-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Security-6D28D9?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DEVELOPER-9333EA?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/DEVOPS-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SECURITY-6D28D9?style=for-the-badge"/>
 </div>
+
+---
+
+## 👾 About Me
+
+```yaml
+Name: Kieu Vinh Tien
+Alias: Kivyn
+Location: Hanoi, Vietnam
+
+Interests:
+  - Software Development
+  - DevOps & Automation
+  - Cybersecurity
+  - Artificial Intelligence
+
+Motto: Build. Learn. Repeat.
+```
 
 ---
 
 ## ◈ GitHub Statistics
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kivyn&show_icons=true&theme=midnight-purple&border_color=58318C&bg_color=0D1117"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=Kivyn&theme=midnight-purple&border=58318C&background=0D1117"/>
+  <img width="85%" src="https://streak-stats.demolab.com?user=Kivyn&theme=midnight-purple&border=58318C&background=0D1117" alt="GitHub Streak"/>
+</div>
+
+<div align="center">
+  <img src="https://img.shields.io/github/followers/Kivyn?style=for-the-badge&color=7C3AED&label=Followers&logo=github"/>
+  <a href="https://github.com/Kivyn?tab=repositories">
+    <img src="https://img.shields.io/badge/View-Repositories-A855F7?style=for-the-badge&logo=github"/>
+  </a>
 </div>
 
 ---
 
-<table width="100%">
+<table>
 <tr>
 <td width="50%" valign="top">
 
@@ -36,13 +60,12 @@
 
 <h3>📌 Current Focus</h3>
 
-<ul>
-<li>Software Development</li>
-<li>CI/CD & DevOps Automation</li>
-<li>Linux & Cybersecurity</li>
-<li>Artificial Intelligence</li>
-<li>Network Security</li>
-</ul>
+<p>💻 Software Development</p>
+<p>⚙️ DevOps & CI/CD</p>
+<p>🐧 Linux & System Administration</p>
+<p>🛡️ Cybersecurity</p>
+<p>🤖 Artificial Intelligence</p>
+<p>🌐 Network Security</p>
 
 </td>
 </tr>
@@ -52,20 +75,28 @@
 
 ## ◈ Contribution Activity
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kivyn&bg_color=0D1117&color=C084FC&line=A855F7&point=E9D5FF&area=true&hide_border=true"/>
+<div align="center">
+  <a href="https://github.com/Kivyn#year-link-2026">
+    <img src="https://img.shields.io/badge/View-GitHub_Contributions-7C3AED?style=for-the-badge&logo=github"/>
+  </a>
+</div>
 
 ---
 
-## ◈ About Me
-
-> IT Student at CMC University.
->
-> Exploring Software Development, DevOps, Cybersecurity and AI.
+## 🎧 Developer Mode
 
 <div align="center">
 
-**Hanoi, Vietnam**
+`SYSTEM ONLINE` · `ALWAYS LEARNING`
 
-**Build. Learn. Repeat.**
+**Code. Coffee. Creativity.**
 
+*Every error is a new lesson.*
+
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=120&section=footer"/>
 </div>
