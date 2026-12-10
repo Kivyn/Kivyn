@@ -1,0 +1,36 @@
+name: Purple Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+      - name: Generate Purple Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Kivyn
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#E9D5FF&color_dots=#191724,#34204E,#6233A6,#9354DB,#C084FC
+
+      - name: Publish Snake
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
