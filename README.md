@@ -97,6 +97,8 @@ Motto: Build. Learn. Repeat.
 
 ---
 
+## 🐍 Contribution Snake
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=120&section=footer"/>
+  <img src="https://raw.githubusercontent.com/Kivyn/Kivyn/output/snake.svg" width="100%" alt="Contribution Snake"/>
 </div>
