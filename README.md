@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.png" alt="Kivyn Banner" />
+  <img src="./assets/Banner.png" alt="Kivyn Banner" />
 </div>
 
 <br>
